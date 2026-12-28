@@ -55,6 +55,7 @@
 - [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) —— 机器人算法图解百科：路径规划、SLAM、MPC、卡尔曼滤波全有动画演示，看懂一个算法胜过读十篇博客
 - [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot) —— 工业级开源飞控，无人机方向入门/深入的标配
 - [rmoss_gazebo](https://github.com/robomaster-oss/rmoss_gazebo) —— RoboMaster OSS 的 Gazebo 仿真栈，没机器人也能跑算法
+- [itwalks](https://github.com/abdumutalipabay0/itwalks) —— 课设/毕设想做腿足机器人、还没下单舵机的时候用（投稿人自己的项目）：网页里填舵机型号、重量和腿长，先看带不带得动，再在 MuJoCo 仿真里学出步态，可导出 ESP32 程序；附 69 种舵机的标称扭矩和别人的实测值，逐条给出处
 
 ## 四、学科竞赛开源
 
